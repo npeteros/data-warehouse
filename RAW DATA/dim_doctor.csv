@@ -1,0 +1,76 @@
+doctor_sk,doctor_id,doctor_name,specialty,branch_key,effective_start_date,effective_end_date,is_current,version_number
+1,DOC001,Shawn Doyle,Pediatrics,3,2022-01-01,2024-02-28,False,1
+2,DOC001,Shawn Doyle,Pediatrics,1,2024-02-28,,True,2
+3,DOC002,Adam Colon,Neurology,3,2022-01-01,2024-08-08,False,1
+4,DOC002,Adam Colon,Neurology,2,2024-08-08,,True,2
+5,DOC003,Steven Montoya,Obstetrics and Gynecology,2,2022-01-01,2025-01-28,False,1
+6,DOC003,Steven Montoya,Obstetrics and Gynecology,1,2025-01-28,,True,2
+7,DOC004,Adam Schwartz,Pediatrics,3,2022-01-01,2023-03-06,False,1
+8,DOC004,Adam Schwartz,Pediatrics,1,2023-03-06,,True,2
+9,DOC005,Joann Alvarado,Obstetrics and Gynecology,1,2022-01-01,2023-12-13,False,1
+10,DOC005,Joann Alvarado,Obstetrics and Gynecology,3,2023-12-13,,True,2
+11,DOC006,Brian Moore,Orthopedics,1,2022-01-01,2025-01-28,False,1
+12,DOC006,Brian Moore,Orthopedics,2,2025-01-28,,True,2
+13,DOC007,Joshua Jackson,Cardiology,3,2022-01-01,2024-02-03,False,1
+14,DOC007,Joshua Jackson,Cardiology,1,2024-02-03,,True,2
+15,DOC008,Michelle Neal,Dermatology,2,2022-01-01,2024-03-18,False,1
+16,DOC008,Michelle Neal,Dermatology,1,2024-03-18,,True,2
+17,DOC009,Dominique Hudson,General Medicine,1,2022-01-01,2023-06-18,False,1
+18,DOC009,Dominique Hudson,General Medicine,2,2023-06-18,,True,2
+19,DOC010,Jennifer Blackwell,Cardiology,3,2022-01-01,2023-11-10,False,1
+20,DOC010,Jennifer Blackwell,Cardiology,2,2023-11-10,,True,2
+21,DOC011,Kristen Jimenez,Dermatology,2,2022-01-01,2023-07-17,False,1
+22,DOC011,Kristen Jimenez,Dermatology,3,2023-07-17,,True,2
+23,DOC012,Amanda Mendoza,Dermatology,1,2022-01-01,2023-06-23,False,1
+24,DOC012,Amanda Mendoza,Dermatology,2,2023-06-23,,True,2
+25,DOC013,Roy Lopez,Internal Medicine,2,2022-01-01,2025-12-13,False,1
+26,DOC013,Roy Lopez,Internal Medicine,1,2025-12-13,,True,2
+27,DOC014,Dana Gilbert,Pediatrics,2,2022-01-01,2024-11-11,False,1
+28,DOC014,Dana Gilbert,Pediatrics,3,2024-11-11,,True,2
+29,DOC015,Jessica Hammond,Obstetrics and Gynecology,1,2022-01-01,2025-10-26,False,1
+30,DOC015,Jessica Hammond,Obstetrics and Gynecology,2,2025-10-26,,True,2
+31,DOC016,Pamela Lopez,Cardiology,2,2022-01-01,,True,1
+32,DOC017,Evan Carroll,Internal Medicine,1,2022-01-01,,True,1
+33,DOC018,Gloria Clements,Neurology,1,2022-01-01,,True,1
+34,DOC019,Hayley Gonzalez,Internal Medicine,1,2022-01-01,,True,1
+35,DOC020,Jeanne Hernandez,Cardiology,2,2022-01-01,,True,1
+36,DOC021,Arthur White,Cardiology,1,2022-01-01,,True,1
+37,DOC022,Matthew Gonzales,Neurology,1,2022-01-01,,True,1
+38,DOC023,Andrea Sanchez,Pediatrics,1,2022-01-01,,True,1
+39,DOC024,Kristin Thomas,Pediatrics,3,2022-01-01,,True,1
+40,DOC025,Amy Cohen,Dermatology,3,2022-01-01,,True,1
+41,DOC026,Joseph Montgomery,Dermatology,1,2022-01-01,,True,1
+42,DOC027,Timothy Wood,General Medicine,3,2022-01-01,,True,1
+43,DOC028,Brian Hall,Pediatrics,2,2022-01-01,,True,1
+44,DOC029,Justin Cervantes,Neurology,3,2022-01-01,,True,1
+45,DOC030,Barbara Walker,Internal Medicine,3,2022-01-01,,True,1
+46,DOC031,Kristy Jones,Internal Medicine,3,2022-01-01,,True,1
+47,DOC032,Susan Pineda,General Medicine,2,2022-01-01,,True,1
+48,DOC033,Diane Jensen,Pediatrics,1,2022-01-01,,True,1
+49,DOC034,Paul Vega,Internal Medicine,1,2022-01-01,,True,1
+50,DOC035,Haley Travis,Neurology,2,2022-01-01,,True,1
+51,DOC036,Thomas Hernandez,Dermatology,1,2022-01-01,,True,1
+52,DOC037,Heather Thomas,General Medicine,3,2022-01-01,,True,1
+53,DOC038,Carrie Coffey,Neurology,1,2022-01-01,,True,1
+54,DOC039,Dr. Isabel Smith PhD,General Medicine,1,2022-01-01,,True,1
+55,DOC040,Joe Page,Obstetrics and Gynecology,1,2022-01-01,,True,1
+56,DOC041,Crystal Morales,Pediatrics,3,2022-01-01,,True,1
+57,DOC042,Heather Mcmahon,Orthopedics,3,2022-01-01,,True,1
+58,DOC043,Jason Quinn,Neurology,1,2022-01-01,,True,1
+59,DOC044,James Cox,Pediatrics,1,2022-01-01,,True,1
+60,DOC045,James Cummings,General Medicine,2,2022-01-01,,True,1
+61,DOC046,Daniel Lee,Obstetrics and Gynecology,1,2022-01-01,,True,1
+62,DOC047,Shane Hopkins,Dermatology,2,2022-01-01,,True,1
+63,DOC048,Stephanie Kelley,Pediatrics,3,2022-01-01,,True,1
+64,DOC049,Jennifer Schneider,Neurology,3,2022-01-01,,True,1
+65,DOC050,Charles Rodriguez,General Medicine,3,2022-01-01,,True,1
+66,DOC051,Elizabeth Wall,Dermatology,2,2022-01-01,,True,1
+67,DOC052,Loretta Williams,Dermatology,3,2022-01-01,,True,1
+68,DOC053,Juan Moore,Neurology,3,2022-01-01,,True,1
+69,DOC054,Joseph White,Obstetrics and Gynecology,1,2022-01-01,,True,1
+70,DOC055,Michael Cruz,Neurology,1,2022-01-01,,True,1
+71,DOC056,Denise Reese,Obstetrics and Gynecology,2,2022-01-01,,True,1
+72,DOC057,Brittney Morales,Internal Medicine,3,2022-01-01,,True,1
+73,DOC058,Christina Jenkins,Cardiology,1,2022-01-01,,True,1
+74,DOC059,Sean Anderson,Cardiology,3,2022-01-01,,True,1
+75,DOC060,Emily Fitzpatrick,Pediatrics,2,2022-01-01,,True,1

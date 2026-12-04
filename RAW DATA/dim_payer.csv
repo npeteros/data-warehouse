@@ -1,0 +1,4 @@
+payer_key,payer_name,payer_type
+1,PhilHealth,Government
+2,HMO,Private
+3,Cash,Self-pay
